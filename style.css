@@ -1,0 +1,719 @@
+* {
+    box-sizing: border-box
+}
+
+:root {
+    --bg: #111113;
+    --panel: #19191c;
+    --panel2: #202024;
+    --line: #343238;
+    --text: #eee9df;
+    --muted: #aaa39a;
+    --gold: #b99a67;
+    --red: #8d3034
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "DM Sans", Arial, sans-serif;
+    min-height: 100vh
+}
+
+.grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .055;
+    z-index: 5;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")
+}
+
+.topbar {
+    height: 72px;
+    border-bottom: 1px solid #2a292c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6.5%;
+    position: relative;
+    z-index: 2;
+    background: #111113
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text);
+    text-decoration: none;
+    font: 600 13px "Cinzel", serif;
+    letter-spacing: 2px
+}
+
+.brand b {
+    color: var(--gold);
+    font-weight: 600
+}
+
+.brand-mark {
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--gold);
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font: 600 20px "Cinzel", serif
+}
+
+.top-note {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #8d8983
+}
+
+.top-note i {
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--red);
+    margin: 0 9px 1px
+}
+
+.hero {
+    max-width: 1280px;
+    margin: auto;
+    min-height: 390px;
+    padding: 76px 7% 34px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #302e30;
+    background: radial-gradient(ellipse at 78% 45%, rgba(115, 36, 40, .2), transparent 34%), linear-gradient(115deg, #171719, #111113 70%)
+}
+
+.hero-copy {
+    max-width: 590px;
+    position: relative;
+    z-index: 1
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    color: var(--gold);
+    font-weight: 700;
+    margin: 0 0 18px
+}
+
+.eyebrow span {
+    color: #77716a
+}
+
+.hero h1 {
+    font: 600 clamp(48px, 7vw, 78px)/.98 "Cinzel", serif;
+    letter-spacing: -2px;
+    margin: 0
+}
+
+.hero h1 em {
+    color: var(--gold);
+    font-style: normal
+}
+
+.intro {
+    color: #aaa39a;
+    line-height: 1.8;
+    font-size: 14px;
+    max-width: 470px;
+    margin: 25px 0 0
+}
+
+.hero-stamp {
+    position: absolute;
+    right: 12%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 190px;
+    height: 190px;
+    border: 1px solid rgba(185, 154, 103, .35);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: rgba(185, 154, 103, .7);
+    outline: 1px solid rgba(185, 154, 103, .13);
+    outline-offset: 8px
+}
+
+.hero-stamp span {
+    font: 600 92px "Cinzel", serif;
+    line-height: 1
+}
+
+.hero-stamp small {
+    text-align: center;
+    font-size: 8px;
+    letter-spacing: 2px;
+    line-height: 1.7
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 22px;
+    left: 7%;
+    right: 7%;
+    display: flex;
+    justify-content: space-between;
+    color: #716c66;
+    font-size: 9px;
+    letter-spacing: 2px
+}
+
+.directory {
+    max-width: 1280px;
+    margin: auto;
+    padding: 64px 7% 90px
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 28px
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 8px
+}
+
+.section-heading h2 {
+    font: 600 30px "Cinzel", serif;
+    margin: 0
+}
+
+.count {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    border: 1px solid #514638;
+    padding: 10px 13px
+}
+
+.toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 28px
+}
+
+.search {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    background: #19191c;
+    border: 1px solid #333136;
+    padding: 0 15px
+}
+
+.search span {
+    font-size: 24px;
+    color: var(--gold)
+}
+
+.search input {
+    width: 100%;
+    background: none;
+    border: 0;
+    outline: 0;
+    color: var(--text);
+    font: 13px "DM Sans", sans-serif
+}
+
+.search input::placeholder {
+    color: #77716c
+}
+
+.filter-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 14px;
+    border: 1px solid #333136;
+    background: #19191c
+}
+
+.filter-wrap span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: var(--gold)
+}
+
+select {
+    background: transparent;
+    border: 0;
+    outline: 0;
+    color: var(--text);
+    font: 12px "DM Sans", sans-serif;
+    min-width: 140px;
+    padding: 14px 0
+}
+
+select option {
+    background: #19191c
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px
+}
+
+.npc-card {
+    border: 1px solid #302e32;
+    background: var(--panel);
+    cursor: pointer;
+    transition: transform .2s, border-color .2s, background .2s;
+    min-width: 0;
+    position: relative;
+    overflow: hidden
+}
+
+.npc-card:hover {
+    transform: translateY(-4px);
+    border-color: #8e7048;
+    background: #202023
+}
+
+.portrait {
+    height: 250px;
+    overflow: hidden;
+    background: #242326;
+    position: relative
+}
+
+.portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 24%;
+    filter: saturate(.82);
+    transition: transform .35s, filter .35s
+}
+
+.npc-card:hover .portrait img {
+    transform: scale(1.04);
+    filter: saturate(1)
+}
+
+.portrait:after {
+    content: "";
+    position: absolute;
+    inset: 40% 0 0;
+    background: linear-gradient(transparent, rgba(14, 14, 16, .7))
+}
+
+.card-number {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(15, 15, 17, .82);
+    border: 1px solid rgba(185, 154, 103, .5);
+    padding: 6px 8px;
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 1px;
+    z-index: 1
+}
+
+.card-info {
+    padding: 16px 15px 17px
+}
+
+.card-name {
+    font: 600 16px "Cinzel", serif;
+    margin: 0 0 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+
+.card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    color: #aaa39a;
+    font-size: 10px
+}
+
+.trail-tag {
+    color: var(--gold);
+    border: 1px solid #514638;
+    padding: 5px 7px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 62%
+}
+
+.card-age {
+    white-space: nowrap
+}
+
+.card-open {
+    display: block;
+    margin-top: 14px;
+    padding-top: 11px;
+    border-top: 1px solid #302e32;
+    color: #8c857c;
+    font-size: 9px;
+    letter-spacing: 1.7px
+}
+
+.no-results {
+    text-align: center;
+    padding: 55px 10px;
+    color: var(--muted);
+    border: 1px dashed #3b383b
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px
+}
+
+.modal.open {
+    display: flex
+}
+
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .82);
+    backdrop-filter: blur(6px)
+}
+
+.profile {
+    position: relative;
+    z-index: 1;
+    width: min(920px, 100%);
+    max-height: min(760px, 90vh);
+    overflow: auto;
+    background: #171719;
+    border: 1px solid #514638;
+    display: grid;
+    grid-template-columns: minmax(240px, .78fr) 1.22fr;
+    box-shadow: 0 25px 90px #000
+}
+
+.close {
+    position: absolute;
+    right: 14px;
+    top: 10px;
+    z-index: 3;
+    background: #171719;
+    border: 1px solid #4a4540;
+    color: var(--text);
+    width: 36px;
+    height: 36px;
+    font-size: 25px;
+    cursor: pointer
+}
+
+.profile-image {
+    position: relative;
+    min-height: 100%;
+    background: #242326
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 560px;
+    max-height: 760px;
+    object-fit: cover;
+    object-position: center 20%
+}
+
+.image-label {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #fff;
+    background: rgba(0, 0, 0, .55);
+    padding: 8px 10px
+}
+
+.profile-content {
+    padding: 46px 42px 24px
+}
+
+.profile-content .eyebrow {
+    margin-bottom: 10px
+}
+
+.profile-content h2 {
+    font: 600 clamp(25px, 4vw, 38px) "Cinzel", serif;
+    margin: 0 35px 15px 0
+}
+
+.profile-meta {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-bottom: 30px
+}
+
+.profile-meta span {
+    border: 1px solid #4a4034;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 1px;
+    padding: 7px 9px
+}
+
+.detail-section {
+    margin: 0 0 25px
+}
+
+.detail-section h3 {
+    font: 600 12px "Cinzel", serif;
+    color: var(--gold);
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #353135
+}
+
+.detail-section p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #c4bdb3;
+    margin: 0
+}
+
+.relations {
+    display: grid;
+    gap: 10px
+}
+
+.relation {
+    padding-left: 12px;
+    border-left: 2px solid #665139
+}
+
+.relation strong {
+    display: block;
+    font-size: 11px;
+    color: #e4d4b9;
+    margin-bottom: 3px
+}
+
+.relation span {
+    font-size: 12px;
+    line-height: 1.65;
+    color: #aaa39a
+}
+
+.profile-foot {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #353135;
+    padding-top: 15px;
+    margin-top: 30px;
+    color: #77716b;
+    font-size: 8px;
+    letter-spacing: 1.8px
+}
+
+footer {
+    border-top: 1px solid #2a292c;
+    padding: 23px 7%;
+    display: flex;
+    justify-content: space-between;
+    color: #77716b;
+    font-size: 9px;
+    letter-spacing: 1.8px
+}
+
+@media(max-width:950px) {
+    .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+
+    .hero-stamp {
+        right: 9%;
+        opacity: .65
+    }
+}
+
+@media(max-width:680px) {
+    .topbar {
+        padding: 0 5%;
+        height: 62px
+    }
+
+    .top-note {
+        font-size: 8px
+    }
+
+    .hero {
+        padding: 65px 6% 55px;
+        min-height: 340px
+    }
+
+    .hero-stamp {
+        width: 115px;
+        height: 115px;
+        right: 8%;
+        top: 42%;
+        opacity: .25
+    }
+
+    .hero-stamp span {
+        font-size: 54px
+    }
+
+    .hero-stamp small {
+        font-size: 6px
+    }
+
+    .hero h1 {
+        font-size: 54px
+    }
+
+    .intro {
+        max-width: 390px;
+        font-size: 13px
+    }
+
+    .hero-bottom {
+        left: 6%;
+        right: 6%;
+        font-size: 8px
+    }
+
+    .directory {
+        padding: 48px 5% 65px
+    }
+
+    .section-heading h2 {
+        font-size: 25px
+    }
+
+    .count {
+        font-size: 8px;
+        padding: 8px
+    }
+
+    .toolbar {
+        flex-direction: column
+    }
+
+    .filter-wrap {
+        height: 46px;
+        justify-content: space-between
+    }
+
+    .filter-wrap select {
+        flex: 1
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 11px
+    }
+
+    .portrait {
+        height: 210px
+    }
+
+    .card-info {
+        padding: 12px
+    }
+
+    .card-name {
+        font-size: 13px
+    }
+
+    .card-meta {
+        font-size: 9px
+    }
+
+    .trail-tag {
+        max-width: 65%
+    }
+
+    .profile {
+        display: block;
+        max-height: 92vh
+    }
+
+    .profile-image {
+        height: 260px;
+        min-height: 0
+    }
+
+    .profile-image img {
+        min-height: 0;
+        height: 260px;
+        object-position: center 25%
+    }
+
+    .profile-content {
+        padding: 28px 22px 22px
+    }
+
+    .profile-content h2 {
+        font-size: 27px
+    }
+
+    .profile-meta {
+        margin-bottom: 23px
+    }
+
+    footer {
+        padding: 20px 5%;
+        font-size: 8px;
+        gap: 12px
+    }
+}
+
+@media(max-width:380px) {
+    .cards {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .portrait {
+        height: 175px
+    }
+
+    .card-name {
+        font-size: 12px
+    }
+
+    .card-info {
+        padding: 10px
+    }
+
+    .top-note {
+        letter-spacing: 1px
+    }
+}
