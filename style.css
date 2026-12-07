@@ -717,3 +717,53 @@ footer {
         letter-spacing: 1px
     }
 }
+
+@media (min-width: 681px) {
+    .profile {
+        height: min(760px, 92vh);
+        max-height: none;
+        overflow: hidden;
+    }
+
+    .profile-image img {
+        min-height: 0;
+        max-height: none;
+    }
+
+    .profile-content {
+        min-height: 0;
+        overflow-y: auto;
+        padding: 30px 28px 18px;
+    }
+
+    .profile-meta {
+        margin-bottom: 18px;
+    }
+
+    .detail-section {
+        margin-bottom: 16px;
+    }
+
+    .relations {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px 12px;
+    }
+
+    .relation {
+        padding-left: 9px;
+    }
+
+    .relation strong {
+        font-size: 10px;
+        margin-bottom: 2px;
+    }
+
+    .relation span {
+        font-size: 11px;
+        line-height: 1.45;
+    }
+
+    .profile-foot {
+        margin-top: 18px;
+    }
+}

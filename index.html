@@ -4,16 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#111113">
-  <title>Howell Archives — Dossiê de NPCs</title>
+  <title>Howell Archives — Dossiê de Personagens</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="grain"></div>
+  <div class="grain" aria-hidden="true"></div>
+
   <header class="topbar">
-    <a class="brand" href="#top"><span class="brand-mark">H</span><span>HOWELL <b>ARCHIVES</b></span></a>
+    <a class="brand" href="#top">
+      <span class="brand-mark">H</span>
+      <span>HOWELL <b>ARCHIVES</b></span>
+    </a>
     <span class="top-note">ARQUIVO CONFIDENCIAL <i></i> MICHIGAN, EUA</span>
   </header>
 
@@ -24,38 +28,90 @@
         <h1>Conheça os<br><em>estudantes.</em></h1>
         <p class="intro">Um arquivo individual de todos os personagens envolvidos no passeio escolar de Howell. Selecione um rosto para consultar seu perfil, personalidade e relações.</p>
       </div>
-      <div class="hero-stamp"><span>H</span><small>HOWELL<br>HIGH SCHOOL<br>STUDENT RECORDS</small></div>
-      <div class="hero-bottom"><span>REGISTRO Nº 036</span><span>ACESSO DO MESTRE</span></div>
+
+      <div class="hero-stamp">
+        <span>H</span>
+        <small>HOWELL<br>HIGH SCHOOL<br>STUDENT RECORDS</small>
+      </div>
+
+      <div class="hero-bottom">
+        <span>REGISTRO Nº <span id="lastRecord">000</span></span>
+        <span>ACESSO DO MESTRE</span>
+      </div>
     </section>
 
     <section class="directory">
-      <div class="section-heading"><div><p class="eyebrow">ÍNDICE GERAL</p><h2>Arquivo de NPCs</h2></div><span class="count" id="count">36 REGISTROS</span></div>
-      <div class="toolbar">
-        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar por nome ou característica..."></label>
-        <label class="filter-wrap"><span>TRILHA</span><select id="trailFilter"><option value="">Todas as trilhas</option></select></label>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ÍNDICE GERAL</p>
+          <h2>Arquivo de Personagens</h2>
+        </div>
+        <span class="count" id="count">CARREGANDO...</span>
       </div>
+
+      <div class="toolbar">
+        <label class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="Buscar por nome ou característica..." autocomplete="off">
+        </label>
+
+        <label class="filter-wrap">
+          <span>TRILHA</span>
+          <select id="trailFilter">
+            <option value="">Todas as trilhas</option>
+          </select>
+        </label>
+      </div>
+
       <div class="cards" id="cards"></div>
       <div class="no-results" id="noResults" hidden>Nenhum personagem encontrado neste arquivo.</div>
     </section>
   </main>
 
-  <footer><span>HOWELL ARCHIVES</span><span>DOCUMENTO DE MESTRE · USO PESSOAL</span></footer>
+  <footer>
+    <span>HOWELL ARCHIVES</span>
+    <span>DOCUMENTO DE MESTRE · USO PESSOAL</span>
+  </footer>
 
   <div class="modal" id="modal" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
+
     <article class="profile" role="dialog" aria-modal="true" aria-labelledby="profileName">
-      <button class="close" id="closeModal" aria-label="Fechar">×</button>
-      <div class="profile-image"><img id="profileImage" src="" alt="Retrato do personagem"><span class="image-label">ARQUIVO VISUAL</span></div>
+      <button class="close" id="closeModal" type="button" aria-label="Fechar">×</button>
+
+      <div class="profile-image">
+        <img id="profileImage" src="" alt="Retrato do personagem">
+        <span class="image-label">ARQUIVO VISUAL</span>
+      </div>
+
       <div class="profile-content">
         <p class="eyebrow" id="profileNumber">REGISTRO Nº 001</p>
         <h2 id="profileName"></h2>
-        <div class="profile-meta"><span id="profileAge"></span><span id="profileTrail"></span></div>
-        <section class="detail-section"><h3>Personalidade e observações</h3><p id="profilePersonality"></p></section>
-        <section class="detail-section"><h3>Relações e vínculos</h3><div class="relations" id="profileRelations"></div></section>
-        <div class="profile-foot"><span>HOWELL ARCHIVES</span><span id="profileId"></span></div>
+
+        <div class="profile-meta">
+          <span id="profileAge"></span>
+          <span id="profileHeight" hidden></span>
+          <span id="profileTrail"></span>
+        </div>
+
+        <section class="detail-section">
+          <h3>Personalidade e observações</h3>
+          <p id="profilePersonality"></p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Relações e vínculos</h3>
+          <div class="relations" id="profileRelations"></div>
+        </section>
+
+        <div class="profile-foot">
+          <span>HOWELL ARCHIVES</span>
+          <span id="profileId"></span>
+        </div>
       </div>
     </article>
   </div>
+
   <script src="npcs.js"></script>
   <script src="script.js"></script>
 </body>
