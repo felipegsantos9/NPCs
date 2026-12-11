@@ -618,5 +618,20 @@ const NPCS = [
       "Antipatia: Zoey “Resenha” Hernandez — considera Zoey inconveniente e não faz questão de esconder sua opinião."
     ],
     "image": "assets/npc_39.jpg"
-  }
+  },
+  {
+  "id": 40,
+  "name": "Arthur Zanforlin",
+  "age": 19,
+  "height": "1,87 m",
+  "trail": "Players",
+  "personality": "Obsessivo, orgulhoso e sarcástico. Domina perfeitamente os estilos de luta que pratica e está constantemente ocupado treinando ou trabalhando. Não perde a confiança facilmente. Apesar de não gostar de se abrir, consegue descontrair quando está entre outras pessoas.",
+  "relations": [
+    "Namoro: N/A — Não gosta de se relacionar romanticamente com pessoas que conhece há pouco tempo.",
+    "Amizade próxima: Abigail — Considera-a uma pessoa legal e uma boa companhia, apesar de achá-la um pouco chata.",
+    "Boa amizade: Mathias Lang — possuem uma boa amizade por conta do interesse em esportes e atividades físicas, além de compartilharem o gosto por desafios.",
+    "Relação social: Não gosta de se abrir, mas gosta de descontrair com os outros."
+  ],
+  "image": "assets/npc_40.jpg"
+}
 ];
