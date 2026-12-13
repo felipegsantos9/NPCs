@@ -644,6 +644,6 @@ const NPCS = [
     "relations": [
         "Amizade: Allison Harries — Jean possui uma relação de amizade com Allison."
     ],
-    "image": "assets/npc_41.webp"
+    "image": "assets/npc_41.png"
 }
 ];
