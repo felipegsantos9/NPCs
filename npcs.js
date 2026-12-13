@@ -633,5 +633,17 @@ const NPCS = [
     "Relação social: Não gosta de se abrir, mas gosta de descontrair com os outros."
   ],
   "image": "assets/npc_40.jpg"
+},
+{
+    id: 41,
+    name: "Jean",
+    age: 18,
+    height: "1,80 m",
+    trail: "Players",
+    personality: "Manipulador, exigente e falso.",
+    relations: [
+        "Amizade: Allison Harries — Jean possui uma relação de amizade com Allison."
+    ],
+    image: "assets/npc_41.webp"
 }
 ];
