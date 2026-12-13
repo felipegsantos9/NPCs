@@ -635,15 +635,15 @@ const NPCS = [
   "image": "assets/npc_40.jpg"
 },
 {
-    id: 41,
-    name: "Jean",
-    age: 18,
-    height: "1,80 m",
-    trail: "Players",
-    personality: "Manipulador, exigente e falso.",
-    relations: [
+    "id": 41,
+    "name": "Jean",
+    "age": 18,
+    "height": "1,80 m",
+    "trail": "Players",
+    "personality": "Manipulador, exigente e falso.",
+    "relations": [
         "Amizade: Allison Harries — Jean possui uma relação de amizade com Allison."
     ],
-    image: "assets/npc_41.webp"
+    "image": "assets/npc_41.webp"
 }
 ];
