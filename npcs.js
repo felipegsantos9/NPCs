@@ -564,8 +564,28 @@ const NPCS = [
     ],
     "image": "assets/npc_36.jpg"
   },
-  {
+    {
     "id": 37,
+    "name": "Kimberly Calloway",
+    "age": 17,
+    "height": "1,62 m",
+    "trail": "Patricinha",
+    "personality": "Manipuladora, mesquinha e tagarela.",
+    "relations": [
+      "Amizade próxima: Isabelle Mason — possuem personalidades parecidas e costumam compartilhar opiniões sobre os outros estudantes.",
+      "Boa amizade: Kylie Davies — costumam conversar e passar tempo juntas, embora Kimberly goste de influenciar algumas de suas decisões.",
+      "Amizade social: April Hayes — mantêm uma boa convivência, apesar das diferenças de personalidade.",
+      "Provocações: Rosemary Williams — vivem trocando comentários e brincadeiras que nem sempre são tão inocentes.",
+      "Interesse amoroso: Kyle Matters III — Kimberly demonstra interesse nele e gosta de chamar sua atenção.",
+      "Relação conturbada: Elizabeth Jones — Kimberly considera seu jeito reservado desagradável e costuma fazer comentários sobre ela.",
+      "Relação social: Robert Chambers — costuma pedir favores a ele, mas raramente demonstra muita gratidão.",
+      "Relação conturbada: Luna Moellmann — conversam com frequência, mas Kimberly se incomoda com a atenção que Luna recebe dos outros estudantes.",
+      "Antipatia: Zoey “Resenha” Hernandez — considera Zoey inconveniente e não faz questão de esconder sua opinião."
+    ],
+    "image": "assets/npc_39.jpg"
+  },
+  {
+    "id": 38,
     "name": "Luna Moellmann",
     "age": 18,
     "height": "1,70 m",
@@ -588,7 +608,7 @@ const NPCS = [
     "image": "assets/npc_37.png"
   },
   {
-    "id": 38,
+    "id": 39,
     "name": "Arthur Williams",
     "age": 17,
     "height": "1,64 m",
@@ -598,26 +618,6 @@ const NPCS = [
       "Interesse amoroso: Beatrice Charles — sente algo por ela, mas prefere guardar para si."
     ],
     "image": "assets/npc_38.jpg"
-  },
-  {
-    "id": 39,
-    "name": "Kimberly Calloway",
-    "age": 17,
-    "height": "1,62 m",
-    "trail": "Patricinha",
-    "personality": "Manipuladora, mesquinha e tagarela.",
-    "relations": [
-      "Amizade próxima: Isabelle Mason — possuem personalidades parecidas e costumam compartilhar opiniões sobre os outros estudantes.",
-      "Boa amizade: Kylie Davies — costumam conversar e passar tempo juntas, embora Kimberly goste de influenciar algumas de suas decisões.",
-      "Amizade social: April Hayes — mantêm uma boa convivência, apesar das diferenças de personalidade.",
-      "Provocações: Rosemary Williams — vivem trocando comentários e brincadeiras que nem sempre são tão inocentes.",
-      "Interesse amoroso: Kyle Matters III — Kimberly demonstra interesse nele e gosta de chamar sua atenção.",
-      "Relação conturbada: Elizabeth Jones — Kimberly considera seu jeito reservado desagradável e costuma fazer comentários sobre ela.",
-      "Relação social: Robert Chambers — costuma pedir favores a ele, mas raramente demonstra muita gratidão.",
-      "Relação conturbada: Luna Moellmann — conversam com frequência, mas Kimberly se incomoda com a atenção que Luna recebe dos outros estudantes.",
-      "Antipatia: Zoey “Resenha” Hernandez — considera Zoey inconveniente e não faz questão de esconder sua opinião."
-    ],
-    "image": "assets/npc_39.jpg"
   },
   {
   "id": 40,
